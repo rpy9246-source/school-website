@@ -1,0 +1,368 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+body{
+    background:#f5f8ff;
+    color:#222;
+}
+/* Navbar */
+header{
+    width:100%;
+    background:#0b3d91;
+    position:sticky;
+    top:0;
+    z-index:1000;
+    box-shadow:0 4px 10px rgba(0,0,0,.2);
+}
+nav{
+    width:90%;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 0;
+}
+.logo{
+    color:#fff;
+    font-size:28px;
+    font-weight:bold;
+    letter-spacing:2px;
+}
+nav ul{
+    list-style:none;
+    display:flex;
+}
+nav ul li{
+    margin-left:25px;
+}
+nav ul li a{
+    color:#fff;
+    text-decoration:none;
+    font-size:17px;
+    transition:.3s;
+}
+nav ul li a:hover{
+    color:#ffd700;
+}
+/* Hero */
+.hero{
+    height:90vh;
+    background:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),
+    url("https://images.unsplash.com/photo-1509062522246-3755977927d7?w=1600");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+.overlay{
+    color:white;
+    animation:fade 1.5s ease;
+}
+.overlay h1{
+    font-size:60px;
+    margin-bottom:20px;
+}
+.overlay span{
+    color:#ffd700;
+}
+.overlay p{
+    font-size:20px;
+    max-width:700px;
+    margin:auto;
+    line-height:1.7;
+}
+/* Button */
+.btn{
+    display:inline-block;
+    margin-top:30px;
+    padding:15px 35px;
+    background:#ffd700;
+    color:#000;
+    text-decoration:none;
+    border-radius:40px;
+    font-weight:bold;
+    transition:.4s;
+}
+.btn:hover{
+    background:#0b3d91;
+    color:#fff;
+    transform:translateY(-5px);
+}
+/* About */
+.about{
+    padding:80px 10%;
+    text-align:center;
+}
+.about h2{
+    font-size:40px;
+    color:#0b3d91;
+    margin-bottom:50px;
+}
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+.card{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 10px 20px rgba(0,0,0,.1);
+    transition:.4s;
+}
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 15px 30px rgba(0,0,0,.2);
+}
+.card h3{
+    color:#0b3d91;
+    margin-bottom:15px;
+}
+/* Contact */
+.contact{
+    background:#0b3d91;
+    color:white;
+    text-align:center;
+    padding:70px 20px;
+}
+.contact h2{
+    margin-bottom:20px;
+    font-size:35px;
+}
+.contact p{
+    margin:10px;
+    font-size:18px;
+}
+/* Footer */
+footer{
+    background:#061d4d;
+    color:white;
+    text-align:center;
+    padding:18px;
+}
+/* Animation */
+@keyframes fade{
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+/* Responsive */
+@media(max-width:768px){
+nav{
+    flex-direction:column;
+}
+nav ul{
+    margin-top:15px;
+}
+.overlay h1{
+    font-size:38px;
+}
+.overlay p{
+    font-size:16px;
+}
+}
+/* ===== Admission Section ===== */
+.admission{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:60px 20px;
+    background:linear-gradient(135deg,#0f4c81,#1f6fb2,#58a6ff);
+}
+.admission form{
+    width:100%;
+    max-width:650px;
+    background:#ffffff;
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 15px 40px rgba(0,0,0,0.25);
+    animation:fadeUp 1s ease;
+}
+.admission h1{
+    text-align:center;
+    color:#0b3d91;
+    font-size:38px;
+    margin-bottom:8px;
+}
+.admission p{
+    text-align:center;
+    color:#666;
+    margin-bottom:25px;
+    font-size:16px;
+}
+.admission input,
+.admission select,
+.admission textarea{
+    width:100%;
+    padding:15px;
+    margin:10px 0;
+    border:2px solid #e5e5e5;
+    border-radius:10px;
+    font-size:16px;
+    outline:none;
+    transition:0.3s;
+}
+.admission textarea{
+    height:120px;
+    resize:none;
+}
+.admission input:focus,
+.admission select:focus,
+.admission textarea:focus{
+    border-color:#0b3d91;
+    box-shadow:0 0 12px rgba(11,61,145,.25);
+}
+.admission button{
+    width:100%;
+    padding:15px;
+    margin-top:20px;
+    border:none;
+    border-radius:10px;
+    background:#0b3d91;
+    color:white;
+    font-size:18px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.4s;
+}
+.admission button:hover{
+    background:#ffd700;
+    color:#000;
+    transform:translateY(-3px);
+    box-shadow:0 10px 20px rgba(0,0,0,.2);
+}
+@keyframes fadeUp{
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+/* Mobile Responsive */
+@media(max-width:768px){
+.admission form{
+    padding:25px;
+}
+.admission h1{
+    font-size:30px;
+}
+.admission input,
+.admission select,
+.admission textarea{
+    font-size:15px;
+}
+}
+/* ========================= */
+/* Fees Page */
+/* ========================= */
+.fees{
+    min-height:100vh;
+    padding:60px 20px;
+    background:linear-gradient(135deg,#0b3d91,#1b5cb8,#4b9cff);
+    text-align:center;
+}
+.fees h1{
+    color:#fff;
+    font-size:45px;
+    margin-bottom:10px;
+}
+.fees p{
+    color:#f5f5f5;
+    margin-bottom:40px;
+    font-size:18px;
+}
+/* Table */
+table{
+    width:90%;
+    max-width:1000px;
+    margin:auto;
+    border-collapse:collapse;
+    background:#fff;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 15px 35px rgba(0,0,0,.25);
+}
+table th{
+    background:#0b3d91;
+    color:#fff;
+    padding:18px;
+    font-size:18px;
+}
+table td{
+    padding:18px;
+    border-bottom:1px solid #ddd;
+    transition:.3s;
+}
+table tr:nth-child(even){
+    background:#f7f9ff;
+}
+table tr:hover{
+    background:#e8f0ff;
+    transform:scale(1.01);
+}
+/* Notice Box */
+.notice{
+    width:90%;
+    max-width:900px;
+    margin:50px auto;
+    background:#fff;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 10px 25px rgba(0,0,0,.2);
+    text-align:left;
+}
+.notice h2{
+    text-align:center;
+    color:#0b3d91;
+    margin-bottom:20px;
+}
+.notice ul{
+    padding-left:20px;
+}
+.notice ul li{
+    margin:15px 0;
+    font-size:17px;
+    color:#444;
+}
+/* Footer */
+footer{
+    background:#061f4a;
+    color:#fff;
+    text-align:center;
+    padding:18px;
+    font-size:15px;
+}
+/* Responsive */
+@media(max-width:768px){
+.fees h1{
+    font-size:32px;
+}
+table{
+    width:100%;
+    font-size:14px;
+}
+table th,
+table td{
+    padding:12px;
+}
+.notice{
+    padding:20px;
+}
+.notice ul li{
+    font-size:15px;
+}
+}
